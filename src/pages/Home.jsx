@@ -288,7 +288,7 @@ export default function Home() {
                       </h3>
 
                       <h4 className="text-xl font-medium text-gray-700 dark:text-gray-300 mb-4">
-                        Backend Engineer Intern
+                        Full Stack Developer Intern
                       </h4>
                     <ul className="list-disc pl-5 space-y-2 text-gray-700 dark:text-gray-300">
                       <li>
