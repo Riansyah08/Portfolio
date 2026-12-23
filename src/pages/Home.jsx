@@ -167,7 +167,7 @@ export default function Home() {
                   <span className="font-semibold text-blue-600 dark:text-blue-400">
                     Muhammad Riyansyah Afandi
                   </span>
-                  , an Informatics student at President University, specializing
+                  , an Informatics Graduate from President University, Concentrating
                   in Artificial Intelligence. My primary interests include
                   Artificial Intelligence, Web Development, and building
                   AI-driven solutions.
@@ -292,16 +292,16 @@ export default function Home() {
                       </h4>
                     <ul className="list-disc pl-5 space-y-2 text-gray-700 dark:text-gray-300">
                       <li>
-                        Developed a Flight Membership & Rewards System using <strong>Oracle OSB 14c</strong> and <strong>Oracle BPM 14c</strong>.
+                        Developed a Flight Membership & Rewards Website, building the frontend with <strong>React</strong> and the backend with <strong>Node.js (Express)</strong>, <strong>Oracle OSB 11g/14c</strong>, and <strong>Oracle BPM 12c/14c</strong>.
                       </li>
                       <li>
-                        Built and integrated <strong>SOAP</strong> web services with <strong>XML</strong>, <strong>WSDL</strong>, and <strong>SOA</strong> principles.
+                        Configured <strong>Oracle WebLogic</strong> to host backend integrations and connect them to the <strong>React</strong> frontend, handled deployments, and prepared domain health check reports in <strong>Excel</strong>.
                       </li>
                       <li>
-                        Managed <strong>Oracle WebLogic</strong>, <strong>Oracle Database</strong>, and <strong>Oracle Coherence</strong> to support enterprise applications. 
+                        Integrated <strong>SOAP web services (XML/WSDL)</strong>, maintained <strong>Oracle Database schemas</strong>, <strong>SQL queries</strong>, and <strong>stored procedures</strong>, and implemented <strong>Oracle Coherence</strong> for distributed caching. 
                       </li>
                       <li>
-                        Delivered technical demonstrations and knowledge-sharing sessions to the company employees.
+                        Wrote technical documentation in English and Indonesian and presented knowledge-sharing demos to 18+ employees.
                       </li>
                     </ul>
                   </BorderGlow>
@@ -333,16 +333,13 @@ export default function Home() {
                       </h4>
                     <ul className="list-disc pl-5 space-y-2 text-gray-700 dark:text-gray-300">
                       <li>
-                        Fixed bugs and improved the functionality of the company's main website.
+                        Developed and refined <strong>React</strong> frontend features while fixing bugs and improving website responsiveness. 
                       </li>
                       <li>
-                        Implemented new UI features and refined existing functionality using React.
+                        Collaborated with backend developers to improve UI functionality and resolve usability issues. 
                       </li>
                       <li>
-                        Improved responsiveness and usability across desktop and mobile devices.
-                      </li>
-                      <li>
-                        Collaborated with Backend Team to test, debug, and deploy frontend enhancements.
+                        Tested and debugged the application across browsers and devices to ensure consistent performance. 
                       </li>
                     </ul>
                   </BorderGlow>
@@ -374,16 +371,13 @@ export default function Home() {
                       </h4>
                     <ul className="list-disc pl-5 space-y-2 text-gray-700 dark:text-gray-300">
                       <li>
-                        Led external relations and partnership initiatives to support club activities.
+                        Led external relations and coordinated partnerships for club events and workshops
                       </li>
                       <li>
-                        Managed collaboration for events and workshops.
+                        Managed division members, delegated responsibilities, and coordinated program execution. 
                       </li>
                       <li>
-                        Managed division members and delegated responsibilities to ensure successful program execution.
-                      </li>
-                      <li>
-                        Conducted research and content preparation for the club's Instagram to support promotions and knowledge sharing.
+                        Researched and prepared Instagram content to support club promotions and knowledge sharing.
                       </li>
                     </ul>
                   </BorderGlow>
@@ -456,16 +450,13 @@ export default function Home() {
                       </h4>
                     <ul className="list-disc pl-5 space-y-2 text-gray-700 dark:text-gray-300">
                       <li>
-                        Coordinated division members and delegated responsibilities to ensure effective team execution.
+                        Coordinated division members and delegated responsibilities to ensure effective team execution. 
                       </li>
                       <li>
-                        Led the organization of IT workshops, competitions, and student development programs.
+                        Organized IT workshops, competitions, and student development programs
                       </li>
                       <li>
-                        Facilitated mentoring sessions to prepare students for national tech competitions.
-                      </li>
-                      <li>
-                        Collaborated with university departments to deliver student development initiatives.
+                        Facilitated mentoring sessions for national tech competitions and collaborated with university departments on student development initiatives.
                       </li>
                     </ul>
                   </BorderGlow>
